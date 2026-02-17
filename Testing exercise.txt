@@ -1,0 +1,88 @@
+JAVA UNIT TESTING EXERCISE - SIMPLE INSTRUCTIONS
+
+Goal
+
+Learn how to test a CUT (Class Under Test) using JUnit.
+
+The CUT is the class you are testing.
+
+In this exercise, the CUTs are:
+
+-   Calculator.java
+-   BankAccount.java
+-   UserService.java
+
+Step 1 - Open the Project
+
+1.  Extract the project folder.
+2.  Open your IDE (IntelliJ, Eclipse, or VS Code).
+3.  Open the folder: java-testing-exercises
+4.  Wait for the project to load.
+
+Step 2 - Identify the CUT
+
+The CUT is located in:
+
+    src/main/java/com/example/
+
+Example:
+
+    Calculator.java   ← CUT
+    BankAccount.java  ← CUT
+    UserService.java  ← CUT
+
+Step 3 - Identify the Test Class
+
+The test class is located in:
+
+    src/test/java/com/example/
+
+Example:
+
+    CalculatorTest.java   ← tests Calculator
+    BankAccountTest.java  ← tests BankAccount
+    UserServiceTest.java  ← tests UserService
+
+Step 4 - Understand CUT and Test Relationship
+
+Each CUT should have a matching test class.
+
+Example:
+
+    CUT: Calculator.java
+    Test: CalculatorTest.java
+
+
+Step 5 - Tests You Must Include
+
+For Calculator CUT:
+
+Include tests for:
+
+-   add()
+-   subtract()
+-   multiply()
+-   divide()
+-   divide by zero (exception test)
+-   negative numbers
+
+For BankAccount CUT:
+
+Include tests for:
+
+-   deposit()
+-   withdraw()
+-   withdraw too much (exception test)
+-   multiple deposits
+-   multiple withdrawals
+
+For UserService CUT:
+
+Include tests for:
+
+-   valid email
+-   invalid email
+-   register user success
+-   invalid email exception
+-   empty username exception
+
